@@ -29,6 +29,8 @@ I'm an early-career engineer from New Delhi. I learn DevOps by building small pr
 
 | Project | What it does | Built with |
 |---|---|---|
+| [docker-node-app](https://github.com/keshav-bawaniwal/docker-node-app) | Small password-protected app, tested and built automatically | Node.js, Docker, GitHub Actions |
+| [bash-automation-scripts](https://github.com/keshav-bawaniwal/bash-automation-scripts) | Backup, disk check and log cleanup scripts | Bash, GitHub Actions |
 | [docker-monitoring-stack](https://github.com/keshav-bawaniwal/docker-monitoring-stack) | Monitors an app with a dashboard and an alert | Prometheus, Grafana, Docker Compose |
 | [nginx-load-balancer](https://github.com/keshav-bawaniwal/nginx-load-balancer) | Shares traffic between three app containers | Nginx, Docker Compose |
 | [kubernetes-basics](https://github.com/keshav-bawaniwal/kubernetes-basics) | Runs a web page on a local cluster | Kubernetes, kind |
