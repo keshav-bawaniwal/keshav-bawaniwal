@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220" role="img" aria-label="Keshav, learning DevOps: code, test, build, run, monitor">
+  <style>
+    text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .name { font-size: 38px; font-weight: 700; }
+    .sub { font-size: 18px; fill: #9da7b3; }
+    .step rect { fill: #161b22; stroke: #30363d; stroke-width: 2; animation: glow 5s infinite; }
+    .step text { font-size: 16px; text-anchor: middle; }
+    .s2 rect { animation-delay: 1s; } .s3 rect { animation-delay: 2s; }
+    .s4 rect { animation-delay: 3s; } .s5 rect { animation-delay: 4s; }
+    .flow { stroke: #2f81f7; stroke-width: 2; stroke-dasharray: 6 6; animation: move 1s linear infinite; }
+    @keyframes glow { 0%, 20% { stroke: #2f81f7; fill: #13233a; } 30%, 100% { stroke: #30363d; fill: #161b22; } }
+    @keyframes move { to { stroke-dashoffset: -12; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="800" height="220" rx="14" fill="#0d1117"/>
+  <text class="name" x="40" y="62">Hi, I'm Keshav</text>
+  <text class="sub" x="40" y="94">Learning DevOps by building small projects</text>
+  <path class="flow" d="M160 160H190M310 160H340M460 160H490M610 160H640"/>
+  <g class="step s1"><rect x="40" y="138" width="120" height="44" rx="8"/><text x="100" y="166">Code</text></g>
+  <g class="step s2"><rect x="190" y="138" width="120" height="44" rx="8"/><text x="250" y="166">Test</text></g>
+  <g class="step s3"><rect x="340" y="138" width="120" height="44" rx="8"/><text x="400" y="166">Build</text></g>
+  <g class="step s4"><rect x="490" y="138" width="120" height="44" rx="8"/><text x="550" y="166">Run</text></g>
+  <g class="step s5"><rect x="640" y="138" width="120" height="44" rx="8"/><text x="700" y="166">Monitor</text></g>
+</svg>
